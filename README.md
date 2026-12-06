@@ -1,12 +1,12 @@
 <!--
 The tiles on this page are drawn by tools/build_tiles.py. To add a project: put a
-880 x 440 JPEG in assets/pictures/, add an entry to PROJECTS in that script, update
-the counts in HERO and HERO_LABEL and anything new in TOOLBOX, run the script, then
-add one card line and one Code link below, and copy HERO_LABEL into the first alt.
+880 x 440 JPEG in assets/pictures/, add an entry to PROJECTS in that script, add
+anything new to TOOLBOX, run the script, then
+add one card line and one Code link below.
 Two cards per paragraph. Each tile follows the visitor's light or dark theme.
 -->
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/hero-dark.svg"><img src="assets/tiles/hero-light.svg" alt="Tan Le Jie. Penang, Malaysia. 6 projects, 5 live pages. A code window describes him as a short Python class: validation engineer by day, based in Penang, degree in Information Systems with Distinction at UTAR, speaks Chinese, English and Malay. It ends: Thanks for dropping by." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/hero-dark.svg"><img src="assets/tiles/hero-light.svg" alt="Tan Le Jie. Penang, Malaysia. A code window describes him as a short Python class: validation engineer by day, based in Penang, degree in Information Systems with Distinction at UTAR, speaks Chinese, English and Malay. It ends: Thanks for dropping by." width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/section-work-dark.svg"><img src="assets/tiles/section-work-light.svg" alt="01. Selected work: click a card to open it" width="100%"></picture>
 

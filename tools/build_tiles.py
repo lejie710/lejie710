@@ -19,7 +19,6 @@ OUT = ROOT / "assets" / "tiles"
 HERO = {
     "pill": "PENANG, MALAYSIA",
     "name": "Tan Le Jie",
-    "facts": ["6 projects", "5 live pages"],
 }
 
 # The window in the hero. Each line is a list of (text, colour key).
@@ -36,7 +35,7 @@ CODE = [
     [("        return ", "kw"), ('"Thanks for dropping by"', "str")],
 ]
 # What a screen reader hears for the hero; keep it in step with HERO and CODE.
-HERO_LABEL = ("Tan Le Jie. Penang, Malaysia. 6 projects, 5 live pages. A code window describes him as a short Python class: "
+HERO_LABEL = ("Tan Le Jie. Penang, Malaysia. A code window describes him as a short Python class: "
               "validation engineer by day, based in Penang, degree in Information Systems with Distinction at UTAR, "
               "speaks Chinese, English and Malay. It ends: Thanks for dropping by.")
 TERMINAL = [
@@ -228,23 +227,15 @@ def hero(theme):
     t = THEMES[theme]
     h = HERO
     pill_w = int(len(h["pill"]) * 9.1) + 52
-    facts, x = "", 64
-    for fact in h["facts"]:
-        w = int(len(fact) * 9.1) + 30
-        facts += (f'<rect x="{x}" y="332" width="{w}" height="34" rx="9" fill="{t["chip"]}" stroke="{t["border"]}"/>'
-                  f'<text x="{x + 15}" y="354" font-family="{MONO}" font-size="15" fill="{t["mid"]}">{escape(fact)}</text>')
-        x += w + 10
     body = f"""{panel(t, 1200, 500, [(t["glow0"], 900, 230, 420), (t["glow1"], 40, 540, 260)])}
-  <rect x="64" y="146" width="{pill_w}" height="34" rx="17" fill="{t["ok"]}" fill-opacity="0.1" stroke="{t["ok"]}" stroke-opacity="0.4"/>
-  <circle cx="85" cy="163" r="4.5" fill="{t["ok"]}"/>
-  <circle cx="85" cy="163" r="4.5" fill="none" stroke="{t["ok"]}" stroke-width="2">
+  <rect x="64" y="174" width="{pill_w}" height="34" rx="17" fill="{t["ok"]}" fill-opacity="0.1" stroke="{t["ok"]}" stroke-opacity="0.4"/>
+  <circle cx="85" cy="191" r="4.5" fill="{t["ok"]}"/>
+  <circle cx="85" cy="191" r="4.5" fill="none" stroke="{t["ok"]}" stroke-width="2">
     <animate attributeName="r" values="4.5;11" dur="1.8s" repeatCount="indefinite"/>
     <animate attributeName="opacity" values="0.7;0" dur="1.8s" repeatCount="indefinite"/>
   </circle>
-  <text x="100" y="168" font-family="{MONO}" font-size="13" font-weight="600" letter-spacing="1.2" fill="{t["ok"]}">{escape(h["pill"])}</text>
-  <text x="60" y="268" font-family="{SANS}" font-size="76" font-weight="800" letter-spacing="-2.4" fill="{t["ink"]}">{escape(h["name"])}</text>
-  <rect x="64" y="306" width="440" height="1" fill="{t["border"]}"/>
-  {facts}
+  <text x="100" y="196" font-family="{MONO}" font-size="13" font-weight="600" letter-spacing="1.2" fill="{t["ok"]}">{escape(h["pill"])}</text>
+  <text x="60" y="298" font-family="{SANS}" font-size="76" font-weight="800" letter-spacing="-2.4" fill="{t["ink"]}">{escape(h["name"])}</text>
 {window(t)}"""
     return svg(1200, 500, HERO_LABEL, body)
 
