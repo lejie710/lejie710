@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 96" width="1200" height="96" role="img" aria-label="Selected work: click a card to open it">
-  <text x="4" y="58" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.5" fill="#141c2e">Selected work</text>
-  <text x="1196" y="56" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16" fill="#6b7689">click a card to open it</text>
-  <line x1="4" y1="82" x2="1196" y2="82" stroke="#d5dae3" stroke-width="2"/>
-  <line x1="4" y1="82" x2="96" y2="82" stroke="#b86e00" stroke-width="4"/>
-</svg>

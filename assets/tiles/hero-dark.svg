@@ -1,28 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Le Jie Tan. Validation engineer by day. I build software in my own time. Penang, Malaysia. 5 projects, 4 live pages, Python and TypeScript.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" role="img" aria-label="Tan Le Jie. Penang, Malaysia. 6 projects, 5 live pages. A code window describes him as a short Python class: validation engineer by day, based in Penang, degree in Information Systems with Distinction at UTAR, speaks Chinese, English and Malay. It ends: Thanks for dropping by.">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="0.5" y2="1">
-      <stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#0d1117"/>
-    </linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#161b22"/><stop offset="1" stop-color="#0d1117"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.04"/></pattern>
+    <radialGradient id="fade" cx="0.75" cy="0.35" r="0.75"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#000"/></radialGradient>
+    <mask id="gridmask"><rect width="1200" height="500" fill="url(#fade)"/></mask>
+    <clipPath id="tile"><rect width="1200" height="500" rx="20"/></clipPath>
+    <radialGradient id="glow0" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#3b82f6" stop-opacity="0.20"/><stop offset="1" stop-color="#3b82f6" stop-opacity="0"/></radialGradient><radialGradient id="glow1" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#14b8a6" stop-opacity="0.20"/><stop offset="1" stop-color="#14b8a6" stop-opacity="0"/></radialGradient>
   </defs>
-  <rect x="1" y="1" width="1198" height="418" rx="22" fill="url(#bg)" stroke="#263043" stroke-width="2"/>
-  <text x="64" y="92" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16" letter-spacing="3" fill="#7a8597">PENANG, MALAYSIA</text>
-  <text x="60" y="178" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="78" font-weight="700" letter-spacing="-1.5" fill="#f2f5fa">Le Jie Tan</text>
-  <text x="64" y="232" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="30" fill="#aab4c5">Validation engineer by day.</text>
-  <text x="64" y="274" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="600" fill="#f5b04a">I build software in my own time.</text>
-  <line x1="64" y1="304" x2="560" y2="304" stroke="#2a344a" stroke-width="2"/>
-  <text x="64" y="341" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="17" fill="#aab4c5">5 projects</text><circle cx="187" cy="335" r="2.5" fill="#7a8597"/><text x="207" y="341" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="17" fill="#aab4c5">4 live pages</text><circle cx="350" cy="335" r="2.5" fill="#7a8597"/><text x="370" y="341" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="17" fill="#aab4c5">Python and TypeScript</text>
-  <defs>
-    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#9db4ff" stop-opacity="0.22"/><stop offset="1" stop-color="#9db4ff" stop-opacity="0"/>
-    </radialGradient>
-    <mask id="crescent">
-      <rect x="640" y="40" width="540" height="300" fill="#fff"/>
-      <circle cx="948" cy="150" r="62" fill="#000"/>
-    </mask>
-  </defs>
-  <circle cx="915" cy="165" r="170" fill="url(#glow)"/>
-  <circle cx="735" cy="95" r="1.6" fill="#dfe6f5" fill-opacity="0.7"/><circle cx="790" cy="180" r="1.2" fill="#dfe6f5" fill-opacity="0.5"/><circle cx="835" cy="70" r="1.3" fill="#dfe6f5" fill-opacity="0.6"/><circle cx="880" cy="235" r="1.1" fill="#dfe6f5" fill-opacity="0.45"/><circle cx="1010" cy="85" r="1.5" fill="#dfe6f5" fill-opacity="0.65"/><circle cx="1055" cy="200" r="1.2" fill="#dfe6f5" fill-opacity="0.5"/><circle cx="1100" cy="130" r="1.7" fill="#dfe6f5" fill-opacity="0.7"/><circle cx="1125" cy="250" r="1.1" fill="#dfe6f5" fill-opacity="0.4"/><circle cx="960" cy="60" r="1.0" fill="#dfe6f5" fill-opacity="0.45"/><circle cx="760" cy="255" r="1.0" fill="#dfe6f5" fill-opacity="0.4"/>
-  <circle cx="915" cy="165" r="70" fill="#e4e9f5" mask="url(#crescent)"/>
-  <line x1="700" y1="300" x2="1130" y2="300" stroke="#2a344a" stroke-width="2"/>
-  <text x="915" y="342" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16" letter-spacing="3" fill="#7a8597">IN MY OWN TIME</text>
+  <g clip-path="url(#tile)">
+    <rect width="1200" height="500" fill="url(#bg)"/>
+    <rect width="1200" height="500" fill="url(#grid)" mask="url(#gridmask)"/>
+    <circle cx="900" cy="230" r="420" fill="url(#glow0)"/><circle cx="40" cy="540" r="260" fill="url(#glow1)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="499" rx="19.5" fill="none" stroke="#30363d"/>
+  <rect x="64" y="146" width="197" height="34" rx="17" fill="#3fb950" fill-opacity="0.1" stroke="#3fb950" stroke-opacity="0.4"/>
+  <circle cx="85" cy="163" r="4.5" fill="#3fb950"/>
+  <circle cx="85" cy="163" r="4.5" fill="none" stroke="#3fb950" stroke-width="2">
+    <animate attributeName="r" values="4.5;11" dur="1.8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.7;0" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="100" y="168" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="600" letter-spacing="1.2" fill="#3fb950">PENANG, MALAYSIA</text>
+  <text x="60" y="268" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="76" font-weight="800" letter-spacing="-2.4" fill="#f0f6fc">Tan Le Jie</text>
+  <rect x="64" y="306" width="440" height="1" fill="#30363d"/>
+  <rect x="64" y="332" width="121" height="34" rx="9" fill="#21262d" stroke="#30363d"/><text x="79" y="354" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" fill="#c9d1d9">6 projects</text><rect x="195" y="332" width="139" height="34" rx="9" fill="#21262d" stroke="#30363d"/><text x="210" y="354" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" fill="#c9d1d9">5 live pages</text>
+  <defs><clipPath id="win"><rect x="596" y="40" width="556" height="420" rx="14"/></clipPath></defs>
+  <g clip-path="url(#win)">
+    <rect x="596" y="40" width="556" height="420" fill="#010409"/>
+    <rect x="596" y="40" width="556" height="42" fill="#161b22"/>
+    <rect x="680" y="48" width="110" height="34" rx="8" fill="#010409"/>
+    <rect x="596" y="342" width="556" height="118" fill="#161b22" opacity="0.55"/>
+  </g>
+  <rect x="596.5" y="40.5" width="555" height="419" rx="13.5" fill="none" stroke="#30363d"/>
+  <rect x="596" y="82" width="556" height="1" fill="#30363d"/>
+  <rect x="596" y="342" width="556" height="1" fill="#30363d"/>
+  <circle cx="618" cy="61" r="5.5" fill="#ff5f57"/><circle cx="636" cy="61" r="5.5" fill="#febc2e"/><circle cx="654" cy="61" r="5.5" fill="#28c840"/>
+  <text x="696" y="70" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#c9d1d9">lejie.py</text>
+  <text x="630" y="114" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#484f58">1</text><text x="630" y="137" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#484f58">2</text><text x="630" y="160" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#484f58">3</text><text x="630" y="183" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#484f58">4</text><text x="630" y="206" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#484f58">5</text><text x="630" y="229" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#484f58">6</text><text x="630" y="252" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#484f58">7</text><text x="630" y="275" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#484f58">8</text><text x="630" y="298" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#484f58">9</text><text x="630" y="321" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#484f58">10</text>
+  <text x="648" y="114" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" xml:space="preserve"><tspan fill="#ff7b72">class </tspan><tspan fill="#d2a8ff">LeJie</tspan><tspan fill="#8b949e">:</tspan></text><text x="648" y="137" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" xml:space="preserve"><tspan fill="#e6edf3">    day_job  </tspan><tspan fill="#8b949e">= </tspan><tspan fill="#a5d6ff">"validation engineer"</tspan></text><text x="648" y="160" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" xml:space="preserve"><tspan fill="#e6edf3">    based_in </tspan><tspan fill="#8b949e">= </tspan><tspan fill="#a5d6ff">"Penang, Malaysia"</tspan></text><text x="648" y="183" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" xml:space="preserve"><tspan fill="#e6edf3">    degree   </tspan><tspan fill="#8b949e">= </tspan><tspan fill="#a5d6ff">"Information Systems (Hons)"</tspan></text><text x="648" y="206" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" xml:space="preserve"><tspan fill="#e6edf3">    grade    </tspan><tspan fill="#8b949e">= </tspan><tspan fill="#a5d6ff">"Distinction"</tspan></text><text x="648" y="229" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" xml:space="preserve"><tspan fill="#e6edf3">    school   </tspan><tspan fill="#8b949e">= </tspan><tspan fill="#a5d6ff">"UTAR"</tspan></text><text x="648" y="252" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" xml:space="preserve"><tspan fill="#e6edf3">    speaks   </tspan><tspan fill="#8b949e">= </tspan><tspan fill="#a5d6ff">["zh", "en", "ms"]</tspan></text><text x="648" y="298" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" xml:space="preserve"><tspan fill="#ff7b72">    def </tspan><tspan fill="#d2a8ff">say_hi</tspan><tspan fill="#8b949e">(self):</tspan></text><text x="648" y="321" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" xml:space="preserve"><tspan fill="#ff7b72">        return </tspan><tspan fill="#a5d6ff">"Thanks for dropping by"</tspan></text>
+  <text x="616" y="366" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="1.5" fill="#8b949e">PYTHON</text>
+  <text x="616" y="390" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" xml:space="preserve"><tspan fill="#3fb950">&gt;&gt;&gt; </tspan><tspan fill="#e6edf3">LeJie().say_hi()</tspan></text><text x="616" y="413" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" xml:space="preserve"><tspan fill="#a5d6ff">'Thanks for dropping by'</tspan></text><text x="616" y="436" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" xml:space="preserve"><tspan fill="#3fb950">&gt;&gt;&gt; </tspan></text>
+  <rect x="649.8" y="423" width="8" height="16" fill="#3fb950">
+    <animate attributeName="opacity" values="1;1;0;0" dur="1.2s" repeatCount="indefinite"/>
+  </rect>
 </svg>
