@@ -45,7 +45,7 @@ TERMINAL = [
 ]
 
 SECTIONS = {
-    "work": {"number": "01", "title": "Selected work", "note": "click a card to open it"},
+    "work": {"number": "01", "title": "Things I've built", "note": "click a card to open it"},
     "toolbox": {"number": "02", "title": "Toolbox", "note": "what the projects are built with"},
 }
 
