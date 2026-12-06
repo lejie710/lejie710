@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Le Jie Tan. Validation engineer by day. I build software in my own time. Penang, Malaysia. 5 projects, 4 live pages, Python and TypeScript.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.5" y2="1">
+      <stop offset="0" stop-color="#fbfaf7"/><stop offset="1" stop-color="#f1f3f7"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="418" rx="22" fill="url(#bg)" stroke="#d5dae3" stroke-width="2"/>
+  <text x="64" y="92" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16" letter-spacing="3" fill="#6b7689">PENANG, MALAYSIA</text>
+  <text x="60" y="178" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="78" font-weight="700" letter-spacing="-1.5" fill="#141c2e">Le Jie Tan</text>
+  <text x="64" y="232" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="30" fill="#4c586b">Validation engineer by day.</text>
+  <text x="64" y="274" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="600" fill="#b86e00">I build software in my own time.</text>
+  <line x1="64" y1="304" x2="560" y2="304" stroke="#d5dae3" stroke-width="2"/>
+  <text x="64" y="341" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="17" fill="#4c586b">5 projects</text><circle cx="187" cy="335" r="2.5" fill="#6b7689"/><text x="207" y="341" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="17" fill="#4c586b">4 live pages</text><circle cx="350" cy="335" r="2.5" fill="#6b7689"/><text x="370" y="341" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="17" fill="#4c586b">Python and TypeScript</text>
+  <defs>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f5b04a" stop-opacity="0.45"/><stop offset="1" stop-color="#f5b04a" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="above"><rect x="640" y="40" width="540" height="260"/></clipPath>
+  </defs>
+  <g clip-path="url(#above)">
+    <circle cx="915" cy="300" r="210" fill="url(#glow)"/>
+    <circle cx="915" cy="300" r="86" fill="#f5b04a"/>
+  </g>
+  <line x1="700" y1="300" x2="1130" y2="300" stroke="#d5dae3" stroke-width="2"/>
+  <text x="915" y="342" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16" letter-spacing="3" fill="#6b7689">BY DAY</text>
+</svg>
