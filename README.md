@@ -8,7 +8,7 @@ Two cards per paragraph. Each tile follows the visitor's light or dark theme.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/hero-dark.svg"><img src="assets/tiles/hero-light.svg" alt="Tan Le Jie. Penang, Malaysia. A code window describes him as a short Python class: validation engineer by day, based in Penang, degree in Information Systems with Distinction at UTAR, speaks Chinese, English and Malay. It ends: Thanks for dropping by." width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/section-work-dark.svg"><img src="assets/tiles/section-work-light.svg" alt="01. Selected work: click a card to open it" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/section-work-dark.svg"><img src="assets/tiles/section-work-light.svg" alt="01. Things I've built: click a card to open it" width="100%"></picture>
 
 <p>
   <a href="https://lejie710.github.io/constellation/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/constellation-dark.svg"><img src="assets/tiles/constellation-light.svg" alt="Constellation: What is over Penang right now? Your browser works out where 29,401 objects in Earth orbit are this second, and whose they are. Built with TypeScript, three.js, Python." width="49%"></picture></a>
