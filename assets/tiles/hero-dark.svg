@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" role="img" aria-label="Tan Le Jie. Penang, Malaysia. 6 projects, 5 live pages. A code window describes him as a short Python class: validation engineer by day, based in Penang, degree in Information Systems with Distinction at UTAR, speaks Chinese, English and Malay. It ends: Thanks for dropping by.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" role="img" aria-label="Tan Le Jie. Penang, Malaysia. A code window describes him as a short Python class: validation engineer by day, based in Penang, degree in Information Systems with Distinction at UTAR, speaks Chinese, English and Malay. It ends: Thanks for dropping by.">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#161b22"/><stop offset="1" stop-color="#0d1117"/></linearGradient>
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.04"/></pattern>
@@ -13,16 +13,14 @@
     <circle cx="900" cy="230" r="420" fill="url(#glow0)"/><circle cx="40" cy="540" r="260" fill="url(#glow1)"/>
   </g>
   <rect x="0.5" y="0.5" width="1199" height="499" rx="19.5" fill="none" stroke="#30363d"/>
-  <rect x="64" y="146" width="197" height="34" rx="17" fill="#3fb950" fill-opacity="0.1" stroke="#3fb950" stroke-opacity="0.4"/>
-  <circle cx="85" cy="163" r="4.5" fill="#3fb950"/>
-  <circle cx="85" cy="163" r="4.5" fill="none" stroke="#3fb950" stroke-width="2">
+  <rect x="64" y="174" width="197" height="34" rx="17" fill="#3fb950" fill-opacity="0.1" stroke="#3fb950" stroke-opacity="0.4"/>
+  <circle cx="85" cy="191" r="4.5" fill="#3fb950"/>
+  <circle cx="85" cy="191" r="4.5" fill="none" stroke="#3fb950" stroke-width="2">
     <animate attributeName="r" values="4.5;11" dur="1.8s" repeatCount="indefinite"/>
     <animate attributeName="opacity" values="0.7;0" dur="1.8s" repeatCount="indefinite"/>
   </circle>
-  <text x="100" y="168" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="600" letter-spacing="1.2" fill="#3fb950">PENANG, MALAYSIA</text>
-  <text x="60" y="268" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="76" font-weight="800" letter-spacing="-2.4" fill="#f0f6fc">Tan Le Jie</text>
-  <rect x="64" y="306" width="440" height="1" fill="#30363d"/>
-  <rect x="64" y="332" width="121" height="34" rx="9" fill="#21262d" stroke="#30363d"/><text x="79" y="354" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" fill="#c9d1d9">6 projects</text><rect x="195" y="332" width="139" height="34" rx="9" fill="#21262d" stroke="#30363d"/><text x="210" y="354" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" fill="#c9d1d9">5 live pages</text>
+  <text x="100" y="196" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="600" letter-spacing="1.2" fill="#3fb950">PENANG, MALAYSIA</text>
+  <text x="60" y="298" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="76" font-weight="800" letter-spacing="-2.4" fill="#f0f6fc">Tan Le Jie</text>
   <defs><clipPath id="win"><rect x="596" y="40" width="556" height="420" rx="14"/></clipPath></defs>
   <g clip-path="url(#win)">
     <rect x="596" y="40" width="556" height="420" fill="#010409"/>
