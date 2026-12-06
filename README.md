@@ -4,6 +4,7 @@ The tiles on this page are drawn by tools/build_tiles.py. To add a project: put 
 anything new to TOOLBOX, run the script, then
 add one card line and one Code link below.
 Two cards per paragraph. Each tile follows the visitor's light or dark theme.
+The full steps and the rules are in tools/README.md; run tools/check_tiles.py before a commit.
 -->
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/hero-dark.svg"><img src="assets/tiles/hero-light.svg" alt="Tan Le Jie. Penang, Malaysia. A code window describes him as a short Python class: validation engineer by day, based in Penang, degree in Information Systems with Distinction at UTAR, speaks Chinese, English and Malay. It ends: Thanks for dropping by." width="100%"></picture>
