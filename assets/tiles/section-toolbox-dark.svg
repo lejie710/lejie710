@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 100" width="1200" height="100" role="img" aria-label="02. Toolbox: what the projects are built with">
+  <text x="2" y="58" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16" font-weight="600" letter-spacing="1" fill="#7dd3fc">02</text>
+  <text x="40" y="60" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="36" font-weight="800" letter-spacing="-0.9" fill="#f0f6fc">Toolbox</text>
+  <text x="1198" y="58" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" fill="#8b949e">what the projects are built with</text>
+  <rect x="0" y="82" width="1200" height="1" fill="#30363d"/>
+  <rect x="0" y="81" width="72" height="3" rx="1.5" fill="#7dd3fc"/>
+</svg>

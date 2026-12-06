@@ -1,44 +1,38 @@
 <!--
-To add a project: save a 880 x 440 picture in assets/, copy one <td> block below,
-change the two links, the picture, the name and the line under it.
-Two cells per row. Start a new <tr> when a row is full.
+The tiles on this page are drawn by tools/build_tiles.py. To add a project: put a
+880 x 440 JPEG in assets/pictures/, add an entry to PROJECTS in that script, update
+the counts in HERO and HERO_LABEL and anything new in TOOLBOX, run the script, then
+add one card line and one Code link below, and copy HERO_LABEL into the first alt.
+Two cards per paragraph. Each tile follows the visitor's light or dark theme.
 -->
 
-Things I have built. Each picture opens its page.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/hero-dark.svg"><img src="assets/tiles/hero-light.svg" alt="Tan Le Jie. Penang, Malaysia. 6 projects, 5 live pages. A code window describes him as a short Python class: validation engineer by day, based in Penang, degree in Information Systems with Distinction at UTAR, speaks Chinese, English and Malay. It ends: Thanks for dropping by." width="100%"></picture>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://lejie710.github.io/nox/"><img src="assets/nox.jpg" width="100%" alt="Nox. After dark. What your laptop does while you sleep. A closed laptop at night under a crescent moon."></a>
-      <br>
-      <b>Nox</b> · <a href="https://lejie710.github.io/nox/">site</a> · <a href="https://github.com/lejie710/nox">code</a>
-      <br>
-      How a PC sleeps and wakes, one laptop through one night.
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://lejie710.github.io/lux/"><img src="assets/lux.jpg" width="100%" alt="Lux. Before light. What your laptop does before it wakes. An open laptop with a dark screen in front of the first line of light on the horizon."></a>
-      <br>
-      <b>Lux</b> · <a href="https://lejie710.github.io/lux/">site</a> · <a href="https://github.com/lejie710/lux">code</a>
-      <br>
-      One firmware boot recorded in a virtual machine, then changed one thing at a time.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://lejie710.github.io/ticket-drop/"><img src="assets/ticket-drop.png" width="100%" alt="Ticket Drop seat map for a concert, with two seats held and a five-minute payment timer."></a>
-      <br>
-      <b>Ticket Drop</b> · <a href="https://lejie710.github.io/ticket-drop/">results</a> · <a href="https://github.com/lejie710/ticket-drop">code</a>
-      <br>
-      A concert ticket sale, tested where it breaks. Runs locally.
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://lejie710.github.io/object-lens/"><img src="assets/object-lens.png" width="100%" alt="Object Lens showing a photo of a coffee cup with labelled boxes around the cup, two spoons and the table."></a>
-      <br>
-      <b>Object Lens</b> · <a href="https://lejie710.github.io/object-lens/">site</a> · <a href="https://github.com/lejie710/object-lens">code</a>
-      <br>
-      Object detection that runs in your browser.
-    </td>
-  </tr>
-</table>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/section-work-dark.svg"><img src="assets/tiles/section-work-light.svg" alt="01. Selected work: click a card to open it" width="100%"></picture>
 
-Also: <a href="https://github.com/lejie710/my-money-management-fyp">My Money Management</a>, a personal finance app for Android.
+<p>
+  <a href="https://lejie710.github.io/constellation/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/constellation-dark.svg"><img src="assets/tiles/constellation-light.svg" alt="Constellation: What is over Penang right now? Your browser works out where 29,401 objects in Earth orbit are this second, and whose they are. Built with TypeScript, three.js, Python." width="49%"></picture></a>
+  <a href="https://lejie710.github.io/nox/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/nox-dark.svg"><img src="assets/tiles/nox-light.svg" alt="Nox: How a PC sleeps and wakes: one laptop through one night, then six chapters. Every statement traces to one of 67 public sources. Built with TypeScript, React, Vitest." width="49%"></picture></a>
+</p>
+<p>
+  <a href="https://lejie710.github.io/lux/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/lux-dark.svg"><img src="assets/tiles/lux-light.svg" alt="Lux: One UEFI boot recorded in a virtual machine, from reset to the handoff, then experiments that each change one thing. Built with Python, TypeScript, React." width="49%"></picture></a>
+  <a href="https://lejie710.github.io/ticket-drop/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/ticket-drop-dark.svg"><img src="assets/tiles/ticket-drop-light.svg" alt="Ticket Drop: A concert ticket sale built to be tested. 50 parallel requests for one seat: 1 hold, 49 refused. 197 automated tests. Built with Python, FastAPI, SQLite, Playwright." width="49%"></picture></a>
+</p>
+<p>
+  <a href="https://lejie710.github.io/object-lens/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/object-lens-dark.svg"><img src="assets/tiles/object-lens-light.svg" alt="Object Lens: Object detection that runs in your browser, with a 116-test suite for stale results, slow downloads and broken model output. Built with JavaScript, Transformers.js, pytest, Selenium." width="49%"></picture></a>
+  <a href="https://github.com/lejie710/my-money-management-fyp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/my-money-management-dark.svg"><img src="assets/tiles/my-money-management-light.svg" alt="My Money Management: A personal finance app for Android from my 2024 final-year project, reworked in 2026: expenses, budgets and forecasts. Built with React Native, Expo, TypeScript." width="49%"></picture></a>
+</p>
+
+<p align="center">
+  <sub>Code:
+  <a href="https://github.com/lejie710/constellation">Constellation</a> ·
+  <a href="https://github.com/lejie710/nox">Nox</a> ·
+  <a href="https://github.com/lejie710/lux">Lux</a> ·
+  <a href="https://github.com/lejie710/ticket-drop">Ticket Drop</a> ·
+  <a href="https://github.com/lejie710/object-lens">Object Lens</a> ·
+  <a href="https://github.com/lejie710/my-money-management-fyp">My Money Management</a></sub>
+</p>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/section-toolbox-dark.svg"><img src="assets/tiles/section-toolbox-light.svg" alt="02. Toolbox: what the projects are built with" width="100%"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/toolbox-dark.svg"><img src="assets/tiles/toolbox-light.svg" alt="Toolbox. Languages: Python, TypeScript, JavaScript, SQL. Front-end: React, React Native, Expo, Vite, three.js, HTML &amp; CSS. Back-end: FastAPI, Flask, REST APIs. Data and ML: SQLite, Firebase, pandas, Prophet, Transformers.js. Testing: pytest, Playwright, Selenium, Vitest, Locust. Tools: Git, GitHub Actions, GitHub Pages, Docker, ESLint, Prettier." width="100%"></picture>
